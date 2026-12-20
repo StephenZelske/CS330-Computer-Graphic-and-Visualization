@@ -1,1 +1,20 @@
 # CS330-Computer-Graphic-and-Visualization
+How do I approach designing software?
+What new design skills has your work on the project helped you to craft?
+The new design skills that my work on the project helped me craft were how to create 3D objects from basic shapes, and add color(s), texture(s), and lighting to them. I learned how to add color using RGBA values and what intensity to make them. Adding textures was also a new skill that I have developed. Downloading PNG files to a specified folder, then writing the proper code to upload that texture and add it to my 3D scene.
+What design process did you follow for your project work?
+The design process I followed for my project work was trial and error. If an object seemed to be too big or too small, I would adjust its scaling on the x, y, and z-axes. If the objects seemed too far away or too not in the right place with regards to the plane mesh, I would adjust the positioning, and keep checking what the output was to see if I was achieving my desired result. 
+How could tactics from your design approach be applied in future work?
+Tactics from my design approach can be applied in future work by being more familiar with the capabilities of C++ and the different type of coding that I can achieve with it. I was under the impression that C++ was for software coding and data, then I started with OpenGL, and that broadened my perspective on coding with C++. Having these different skills have made me a more well rounded programmer. 
+How do I approach developing programs?
+What new development strategies did you use while working on your 3D scene?
+New development strategies I used while working on my 3D scene were modifying multiple classes, and then the SceneManager coding. To add different textures and lighting, it required me to make sure I had the proper functions, and that they were implemented correctly. 
+How did iteration factor into your development?
+Iteration played a big factor in my development. First, learned how to add the proper shapes to my scene and implement to correct plane. Then, it was adding color to the shapes and plane. Then, added texture, and followed it up with lighting. Going step by step with each different focus on a different subject area helped me build to the 3D scene that I had wanted to achieve. 
+How has your approach to developing code evolved throughout the milestones, which led you to the project’s completion?
+My approach to developing code evolved throughout the milestones, which led me to the project's completion. Implementing different subjects (lighting, textures, color, shapes and their positioning) helped my approach evolve. It even led me to go back and change some of my coding because I learned something new, or realized I can add more to it. I got more comfortable with changing the values on scaling and positioning, I understood what each value on the lighting meant, and I learned how to be more accurate with my RGBA values.
+How can computer science help me in reaching my goals?
+How do computational graphics and visualizations give you new knowledge and skills that can be applied in your future educational pathway?
+Computational graphics and visualizations gives me knowledge and skills that can be applied to my future educational pathway by making me more comfortable with C++, and coding as a whole. I can apply my comfort in being more experienced in classes and how to implement them into my main program. Knowing how to use OpenGL and applying its concepts has made me more well rounded.
+How do computational graphics and visualizations give you new knowledge and skills that can be applied in your future professional pathway?
+Computational graphics and visualizations gives me new knowledge and skills that can be applied in my future professional pathway by showcasing my different abilities in coding. My understanding when developing a concept, to work on it piece by piece. I may know what I want the end result to be, but I am more knowledgeable in how to take it from step one, to step two, etc.
